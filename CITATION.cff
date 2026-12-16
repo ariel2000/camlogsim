@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use CamLogSim."
+title: "CamLogSim: Cameroon Well Logging Simulator"
+type: software
+version: "1.0.0"
+authors:
+  - given-names: Ariel
+    family-names: Bounou Guimking
+    affiliation: Novosibirsk State Technical University
+    orcid: "https://orcid.org/0009-0003-1847-2436"
+repository-code: "https://github.com/ariel2000/camlogsim"
+url: "https://ariel2000.github.io/camlogsim/"
