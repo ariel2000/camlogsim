@@ -10,3 +10,16 @@ authors:
     orcid: "https://orcid.org/0009-0003-1847-2436"
 repository-code: "https://github.com/ariel2000/camlogsim"
 url: "https://ariel2000.github.io/camlogsim/"
+abstract: >-
+  CamLogSim computes synthetic 16-inch and 64-inch normal resistivity logs
+  for sandstone models informed by published studies of the Douala and
+  Rio del Rey basins, Cameroon. An axisymmetric finite-volume solver
+  models borehole and invasion effects. Users can vary water saturation,
+  porosity and fluid resistivities to examine apparent resistivity and
+  curve separation. The examples are synthetic, not measured well logs.
+keywords:
+  - well logging
+  - electrical resistivity
+  - petrophysics
+  - finite volume method
+  - Cameroon
