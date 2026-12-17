@@ -1,5 +1,7 @@
 # CamLogSim — Cameroon Well Logging Simulator
 
+[![CamLogSim v1.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25335626.svg)](https://doi.org/10.5281/zenodo.25335626)
+
 [Launch the simulator](https://ariel2000.github.io/camlogsim/) · [Citation metadata](CITATION.cff)
 
 **Ariel Bounou Guimking** · Faculty of Physics and Technology, Novosibirsk State Technical University · [ORCID](https://orcid.org/0009-0003-1847-2436)
@@ -23,4 +25,4 @@ Fluid settings are scenarios, not measured logs. No gas, clay conduction, anisot
 Run `python -m http.server 8080` in this folder and open http://localhost:8080/. Run `node check.cjs` for centre comparisons against a separate Python discretization. No dependencies or credentials required.
 
 ## How to cite
-Bounou Guimking, A. (2026). CamLogSim: Cameroon Well Logging Simulator (v1.0.0) [Computer software]. https://github.com/ariel2000/camlogsim
+Bounou Guimking, A. (2026). CamLogSim: Cameroon Well Logging Simulator (v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25335626
