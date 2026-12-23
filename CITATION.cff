@@ -9,6 +9,8 @@ authors:
     family-names: Bounou Guimking
     affiliation: Novosibirsk State Technical University
     orcid: "https://orcid.org/0009-0003-1847-2436"
+  - given-names: "Daria M."
+    family-names: Evmenova
 repository-code: "https://github.com/ariel2000/camlogsim"
 url: "https://ariel2000.github.io/camlogsim/"
 abstract: >-
@@ -18,6 +20,8 @@ abstract: >-
   models borehole and invasion effects. Users can vary water saturation,
   porosity and fluid resistivities to examine apparent resistivity and
   curve separation. The examples are synthetic, not measured well logs.
+  Daria M. Evmenova is the scientific co-author and co-editor of the
+  associated study. Ariel Bounou Guimking developed the simulator.
 keywords:
   - well logging
   - electrical resistivity

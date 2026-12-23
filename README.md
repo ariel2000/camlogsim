@@ -6,6 +6,10 @@
 
 **Ariel Bounou Guimking** · Faculty of Physics and Technology, Novosibirsk State Technical University · [ORCID](https://orcid.org/0009-0003-1847-2436)
 
+**Daria M. Evmenova** (Дарья Михайловна Евменова) · Scientific co-author and co-editor
+
+The study grew out of well-log interpretation exercises and discussions with Daria M. Evmenova. Her contribution concerns the scientific framing and manuscript revision. Ariel Bounou Guimking developed the simulator.
+
 ## Quick experiment
 Run Douala X2 at 30.8% water saturation, then change only Sw to 100%. Compare both apparent resistivities and Q at the bed centre. A high Q alone does not identify oil. Inspect individual depths by tapping the plot. CSV and LAS contain relative depth, short and long readings and Q. PNG and print/PDF provide visual output.
 
@@ -25,4 +29,4 @@ Fluid settings are scenarios, not measured logs. No gas, clay conduction, anisot
 Run `python -m http.server 8080` in this folder and open http://localhost:8080/. Run `node check.cjs` for centre comparisons against a separate Python discretization. No dependencies or credentials required.
 
 ## How to cite
-Bounou Guimking, A. (2026). CamLogSim: Cameroon Well Logging Simulator (v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25335626
+Bounou Guimking, A., & Evmenova, D. M. (2026). CamLogSim: Cameroon Well Logging Simulator (v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25335626
